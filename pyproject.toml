@@ -1,0 +1,17 @@
+[project]
+name = "risky"
+version = "0.0.1"
+description = "Integrated Real-Time Multi-Hazard Disaster Risk Management (DRM) Tool"
+readme = "README.md"
+authors = [
+    { name = "Justin Schembri", email = "j.schembri@tudelft.nl" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+risky = "risky:main"
+
+[build-system]
+requires = ["uv_build>=0.10.0,<0.11.0"]
+build-backend = "uv_build"
